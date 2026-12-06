@@ -2,8 +2,8 @@ import { useState, useEffect, useCallback } from 'react'
 import { projects as staticProjects } from '../data/projects'
 
 const GITHUB_USERNAME = 'parshvashah2008'
-const CACHE_KEY = 'parshva_github_universe_cache_v5'
-const FALLBACK_STORAGE_KEY = 'parshva_github_universe_fallback_v5'
+const CACHE_KEY = 'parshva_github_universe_cache_v6'
+const FALLBACK_STORAGE_KEY = 'parshva_github_universe_fallback_v6'
 const CACHE_DURATION_MS = 60 * 1000 // 1 minute so new repos & GitHub Pages deployments appear rapidly
 
 const EXCLUDED_REPOS = new Set([
@@ -25,8 +25,9 @@ const REPO_ALIAS_TO_CASE_STUDY_ID = {
 }
 
 const KNOWN_LIVE_URLS = {
-  'voxfire-io': `https://${GITHUB_USERNAME}.github.io/voxfire-io/`,
+  'voxfire-io': 'https://parshva-voxfire.netlify.app/',
   'safar-ai': 'https://safar-ai.netlify.app/',
+  'aegisgrid': 'https://parshva-aegisgrid.netlify.app/',
 }
 
 const TECH_RATIONALE_MAP = {

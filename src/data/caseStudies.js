@@ -20,7 +20,7 @@ export const caseStudies = [
     color: '#c8f53c',
     secondaryColor: '#8ba352',
     stack: ['FastAPI', 'SQLAlchemy', 'Twilio Webhooks', 'Python 3.12', 'Pydantic v2', 'PostgreSQL'],
-    liveUrl: 'https://parshvashah2008.github.io/whatsapp-bot/',
+    liveUrl: 'https://parshva-fsm-engine.netlify.app/',
     linkLabel: 'Live FSM Studio',
     githubUrl: 'https://github.com/parshvashah2008/whatsapp-bot',
     summary: 'A configuration-driven FSM engine enabling one FastAPI instance to onboard unlimited local businesses via isolated JSON declarative state schemas.',
@@ -67,7 +67,7 @@ export const caseStudies = [
       ],
       resultsLearnings: 'Successfully validated with local clients in salons and tuition centers. Reduced manual WhatsApp query load by over 70%. Demonstrated that clean architectural separation (decoupling state graphs from network webhooks) makes complex systems reliable and maintainable.',
       links: {
-        live: 'https://parshvashah2008.github.io/whatsapp-bot/',
+        live: 'https://parshva-fsm-engine.netlify.app/',
         github: 'https://github.com/parshvashah2008/whatsapp-bot'
       },
       nextProjectId: 'jee-doubt-solver'
@@ -401,7 +401,7 @@ export const caseStudies = [
     color: '#c8f53c',
     secondaryColor: '#8ba352',
     stack: ['Anthropic Claude Agent SDK', 'Model Context Protocol (MCP)', 'Python 3.12', 'JSON-RPC', 'Pydantic'],
-    liveUrl: 'https://parshvashah2008.github.io/agentic-mcp-explorer/',
+    liveUrl: 'https://parshva-mcp-lab.netlify.app/',
     linkLabel: 'Open MCP Inspector',
     githubUrl: 'https://github.com/parshvashah2008/agentic-mcp-explorer',
     summary: 'A systems architecture lab implementing Anthropic Model Context Protocol (MCP) servers, multi-agent tool routing, structured output validators, and autonomous debugging pipelines.',
@@ -446,7 +446,7 @@ export const caseStudies = [
       ],
       resultsLearnings: 'Solidified deep architectural knowledge of enterprise AI agent deployment. Directly informs my freelance automation systems and client AI architectures.',
       links: {
-        live: 'https://parshvashah2008.github.io/agentic-mcp-explorer/',
+        live: 'https://parshva-mcp-lab.netlify.app/',
         github: 'https://github.com/parshvashah2008/agentic-mcp-explorer'
       },
       nextProjectId: 'cybernetic-audiovisual-lab'
@@ -464,7 +464,7 @@ export const caseStudies = [
     color: '#8be28a',
     secondaryColor: '#c8f53c',
     stack: ['Three.js', 'Custom GLSL Shaders', 'Web Audio API', 'Simplex Noise', 'WebGL 2.0'],
-    liveUrl: 'https://parshvashah2008.github.io/cybernetic-audiovisual-lab/',
+    liveUrl: 'https://parshva-audiovisual-lab.netlify.app/',
     linkLabel: 'Launch Visualizer',
     githubUrl: 'https://github.com/parshvashah2008/cybernetic-audiovisual-lab',
     summary: 'A high-performance procedural graphics and sound synthesis laboratory rendering mathematical audio-reactive manifolds and cybernetic particle surfaces at 60 FPS.',
@@ -509,7 +509,7 @@ export const caseStudies = [
       ],
       resultsLearnings: 'Deepened foundational understanding of graphics programming, GPU pipeline architecture, and mathematical simulation. Direct inspiration for the 3D portfolio experience.',
       links: {
-        live: 'https://parshvashah2008.github.io/cybernetic-audiovisual-lab/',
+        live: 'https://parshva-audiovisual-lab.netlify.app/',
         github: 'https://github.com/parshvashah2008/cybernetic-audiovisual-lab'
       },
       nextProjectId: 'whatsapp-bot'
