@@ -9,6 +9,7 @@ const CACHE_DURATION_MS = 60 * 1000 // 1 minute so new repos & GitHub Pages depl
 const EXCLUDED_REPOS = new Set([
   'parshva-portfolio',
   'parshvashah',
+  'parshvashah2008',
   '.github',
 ])
 
