@@ -20,9 +20,9 @@ export const caseStudies = [
     color: '#c8f53c',
     secondaryColor: '#8ba352',
     stack: ['FastAPI', 'SQLAlchemy', 'Twilio Webhooks', 'Python 3.12', 'Pydantic v2', 'PostgreSQL'],
-    liveUrl: 'https://github.com/parshvashah2008',
-    linkLabel: 'Architecture Spec',
-    githubUrl: 'https://github.com/parshvashah2008',
+    liveUrl: 'https://parshvashah2008.github.io/whatsapp-bot/',
+    linkLabel: 'Live FSM Studio',
+    githubUrl: 'https://github.com/parshvashah2008/whatsapp-bot',
     summary: 'A configuration-driven FSM engine enabling one FastAPI instance to onboard unlimited local businesses via isolated JSON declarative state schemas.',
     
     // 16-Point Case Study Breakdown
@@ -67,8 +67,8 @@ export const caseStudies = [
       ],
       resultsLearnings: 'Successfully validated with local clients in salons and tuition centers. Reduced manual WhatsApp query load by over 70%. Demonstrated that clean architectural separation (decoupling state graphs from network webhooks) makes complex systems reliable and maintainable.',
       links: {
-        live: 'https://github.com/parshvashah2008',
-        github: 'https://github.com/parshvashah2008'
+        live: 'https://parshvashah2008.github.io/whatsapp-bot/',
+        github: 'https://github.com/parshvashah2008/whatsapp-bot'
       },
       nextProjectId: 'jee-doubt-solver'
     }
@@ -87,7 +87,7 @@ export const caseStudies = [
     stack: ['React', 'Vite', 'Tailwind CSS', 'OpenAI API', 'Google Gemini 1.5 Pro', 'Groq LPU', 'DeepSeek', 'KaTeX'],
     liveUrl: 'https://jee-doubts-solver.netlify.app/',
     linkLabel: 'Open Application',
-    githubUrl: 'https://github.com/parshvashah2008',
+    githubUrl: 'https://github.com/parshvashah2008/jee-doubt-solver',
     summary: 'A resilient STEM solving engine routing queries across 5 LLM providers with automatic visual OCR inspection, LaTeX math typesetting, and zero-downtime key rotation.',
     
     sections: {
@@ -132,7 +132,7 @@ export const caseStudies = [
       resultsLearnings: 'Deployed live on Netlify with active daily student usage across peer groups. Demonstrated the value of building resilience at the application layer rather than relying on a single AI provider.',
       links: {
         live: 'https://jee-doubts-solver.netlify.app/',
-        github: 'https://github.com/parshvashah2008'
+        github: 'https://github.com/parshvashah2008/jee-doubt-solver'
       },
       nextProjectId: 'scholars-hub'
     }
@@ -151,7 +151,7 @@ export const caseStudies = [
     stack: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Netlify Edge', 'SEO Meta'],
     liveUrl: 'https://scholars-hub-surat.netlify.app/',
     linkLabel: 'View Live Website',
-    githubUrl: 'https://github.com/parshvashah2008',
+    githubUrl: 'https://github.com/parshvashah2008/Scholars-Hub---Website',
     summary: 'A fast, responsive web platform engineered for a leading coaching institute in Surat, transforming student enrollment and parent discovery.',
     
     sections: {
@@ -195,7 +195,7 @@ export const caseStudies = [
       resultsLearnings: 'Successfully launched in production. The client reported a noticeable increase in direct digital inquiries during the subsequent academic enrollment cycle.',
       links: {
         live: 'https://scholars-hub-surat.netlify.app/',
-        github: 'https://github.com/parshvashah2008'
+        github: 'https://github.com/parshvashah2008/Scholars-Hub---Website'
       },
       nextProjectId: 'particle-storm'
     }
@@ -214,7 +214,7 @@ export const caseStudies = [
     stack: ['MediaPipe Hands', 'HTML5 Canvas', 'JavaScript ES6', 'OpenCV', 'WebGL', 'Vector Physics'],
     liveUrl: 'https://particlestormz.netlify.app/',
     linkLabel: 'Launch Experiment',
-    githubUrl: 'https://github.com/parshvashah2008',
+    githubUrl: 'https://github.com/parshvashah2008/particle-storm',
     summary: 'A real-time spatial interaction experiment where physical hand gestures tracked via webcam become gravitational attractors controlling thousands of kinetic particles.',
     
     sections: {
@@ -258,7 +258,7 @@ export const caseStudies = [
       resultsLearnings: 'Deepened my mastery of real-time computer vision, linear algebra, vector physics, and browser performance profiling. Demonstrated that web browsers can deliver spatial experiences once reserved for native desktop apps.',
       links: {
         live: 'https://particlestormz.netlify.app/',
-        github: 'https://github.com/parshvashah2008'
+        github: 'https://github.com/parshvashah2008/particle-storm'
       },
       nextProjectId: 'virtual-blackboard'
     }
@@ -277,7 +277,7 @@ export const caseStudies = [
     stack: ['MediaPipe Hands', 'Python OpenCV', 'HTML5 Canvas', 'Geometric Gesture Recognition', 'Fast Fourier Smoothing'],
     liveUrl: 'https://blackboardz.netlify.app/',
     linkLabel: 'Launch Blackboard',
-    githubUrl: 'https://github.com/parshvashah2008',
+    githubUrl: 'https://github.com/parshvashah2008/virtual-blackboard',
     summary: 'A computer vision application allowing teachers and students to write, draw geometric shapes, switch colors, and clear the canvas in mid-air using hand gestures.',
     
     sections: {
@@ -321,7 +321,7 @@ export const caseStudies = [
       resultsLearnings: 'Demonstrated how intelligent software filtering and computer vision heuristics can overcome the physical absence of tactile hardware.',
       links: {
         live: 'https://blackboardz.netlify.app/',
-        github: 'https://github.com/parshvashah2008'
+        github: 'https://github.com/parshvashah2008/virtual-blackboard'
       },
       nextProjectId: 'speak-smart-club'
     }
@@ -340,7 +340,7 @@ export const caseStudies = [
     stack: ['React', 'Vite', 'Tailwind CSS', 'Accessible UX', 'Netlify Edge', 'WhatsApp Business Linkage'],
     liveUrl: 'https://speaksmartclub.netlify.app/',
     linkLabel: 'View Live Portal',
-    githubUrl: 'https://github.com/parshvashah2008',
+    githubUrl: 'https://github.com/parshvashah2008/speak-smart-club',
     summary: 'A client website built for an English communication academy featuring structured batch schedules, curriculum guides, student audio testimonials, and direct WhatsApp enrollment.',
     
     sections: {
@@ -384,7 +384,7 @@ export const caseStudies = [
       resultsLearnings: 'Successfully transitioned the client away from unstructured social media messaging to an organized digital admissions pipeline, increasing consultation bookings.',
       links: {
         live: 'https://speaksmartclub.netlify.app/',
-        github: 'https://github.com/parshvashah2008'
+        github: 'https://github.com/parshvashah2008/speak-smart-club'
       },
       nextProjectId: 'agentic-mcp-explorer'
     }
@@ -401,9 +401,9 @@ export const caseStudies = [
     color: '#c8f53c',
     secondaryColor: '#8ba352',
     stack: ['Anthropic Claude Agent SDK', 'Model Context Protocol (MCP)', 'Python 3.12', 'JSON-RPC', 'Pydantic'],
-    liveUrl: '#experiments',
-    linkLabel: 'Explore Playground',
-    githubUrl: 'https://github.com/parshvashah2008',
+    liveUrl: 'https://parshvashah2008.github.io/agentic-mcp-explorer/',
+    linkLabel: 'Open MCP Inspector',
+    githubUrl: 'https://github.com/parshvashah2008/agentic-mcp-explorer',
     summary: 'A systems architecture lab implementing Anthropic Model Context Protocol (MCP) servers, multi-agent tool routing, structured output validators, and autonomous debugging pipelines.',
     
     sections: {
@@ -446,8 +446,8 @@ export const caseStudies = [
       ],
       resultsLearnings: 'Solidified deep architectural knowledge of enterprise AI agent deployment. Directly informs my freelance automation systems and client AI architectures.',
       links: {
-        live: '#experiments',
-        github: 'https://github.com/parshvashah2008'
+        live: 'https://parshvashah2008.github.io/agentic-mcp-explorer/',
+        github: 'https://github.com/parshvashah2008/agentic-mcp-explorer'
       },
       nextProjectId: 'cybernetic-audiovisual-lab'
     }
@@ -464,9 +464,9 @@ export const caseStudies = [
     color: '#8be28a',
     secondaryColor: '#c8f53c',
     stack: ['Three.js', 'Custom GLSL Shaders', 'Web Audio API', 'Simplex Noise', 'WebGL 2.0'],
-    liveUrl: '#experiments',
+    liveUrl: 'https://parshvashah2008.github.io/cybernetic-audiovisual-lab/',
     linkLabel: 'Launch Visualizer',
-    githubUrl: 'https://github.com/parshvashah2008',
+    githubUrl: 'https://github.com/parshvashah2008/cybernetic-audiovisual-lab',
     summary: 'A high-performance procedural graphics and sound synthesis laboratory rendering mathematical audio-reactive manifolds and cybernetic particle surfaces at 60 FPS.',
     
     sections: {
@@ -509,8 +509,8 @@ export const caseStudies = [
       ],
       resultsLearnings: 'Deepened foundational understanding of graphics programming, GPU pipeline architecture, and mathematical simulation. Direct inspiration for the 3D portfolio experience.',
       links: {
-        live: '#experiments',
-        github: 'https://github.com/parshvashah2008'
+        live: 'https://parshvashah2008.github.io/cybernetic-audiovisual-lab/',
+        github: 'https://github.com/parshvashah2008/cybernetic-audiovisual-lab'
       },
       nextProjectId: 'whatsapp-bot'
     }

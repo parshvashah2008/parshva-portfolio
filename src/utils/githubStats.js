@@ -2,8 +2,8 @@ import { useState, useEffect, useCallback } from 'react'
 import { projects as staticProjects } from '../data/projects'
 
 const GITHUB_USERNAME = 'parshvashah2008'
-const CACHE_KEY = 'parshva_github_universe_cache_v4'
-const FALLBACK_STORAGE_KEY = 'parshva_github_universe_fallback_v4'
+const CACHE_KEY = 'parshva_github_universe_cache_v5'
+const FALLBACK_STORAGE_KEY = 'parshva_github_universe_fallback_v5'
 const CACHE_DURATION_MS = 60 * 1000 // 1 minute so new repos & GitHub Pages deployments appear rapidly
 
 const EXCLUDED_REPOS = new Set([
@@ -20,6 +20,8 @@ const REPO_ALIAS_TO_CASE_STUDY_ID = {
   'particle-storm': 'particle-storm',
   'virtual-blackboard': 'virtual-blackboard',
   'speak-smart-club': 'speak-smart-club',
+  'agentic-mcp-explorer': 'agentic-mcp-explorer',
+  'cybernetic-audiovisual-lab': 'cybernetic-audiovisual-lab',
 }
 
 const KNOWN_LIVE_URLS = {
@@ -331,7 +333,7 @@ let inflightFetchPromise = null
 
 const DEFAULT_STATS = {
   username: GITHUB_USERNAME,
-  publicRepos: 6,
+  publicRepos: 13,
   followers: 0,
   latestRepo: 'parshva-portfolio',
   latestPushedAt: 'Today',
