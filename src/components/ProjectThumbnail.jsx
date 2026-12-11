@@ -46,43 +46,6 @@ export default function ProjectThumbnail({ project, className = '' }) {
     )
   }
 
-  if (id === 'jee-doubt-solver') {
-    return (
-      <div className={`relative w-full h-full overflow-hidden bg-[#0c100e] rounded-xl flex flex-col justify-between p-4 font-mono select-none ${className}`}>
-        <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#d8b375_1px,transparent_1px)] [background-size:16px_16px]" />
-        
-        {/* Top bar */}
-        <div className="relative z-10 flex items-center justify-between text-[11px] text-[#d8b375]">
-          <span className="flex items-center gap-1.5 font-semibold">
-            <span className="w-2 h-2 rounded-full bg-[#d8b375] animate-pulse" />
-            Multi-LLM · STEM Engine
-          </span>
-          <span className="text-[10px] text-white/40">OCR + LATEX</span>
-        </div>
-
-        {/* Central Visual: Equation & Provider Fallback */}
-        <div className="relative z-10 my-auto py-2 space-y-2">
-          <div className="p-2.5 rounded bg-white/[0.03] border border-[#d8b375]/30 text-[11px]">
-            <div className="text-[9px] uppercase tracking-wider text-[#d8b375]/80 mb-1">Rotational Dynamics · Calculus</div>
-            <div className="font-serif italic text-[16px] text-[#f4f1ea]">
-              {"\\int_0^R (2\\pi r \\sigma) \\cdot r^2 \\, dr = \\frac{1}{2} M R^2"}
-            </div>
-          </div>
-          <div className="flex items-center gap-1.5 text-[9.5px]">
-            <span className="px-1.5 py-0.5 rounded bg-[#c8f53c]/15 text-[#c8f53c] border border-[#c8f53c]/30">Gemini Vision ✓</span>
-            <span className="px-1.5 py-0.5 rounded bg-[#d8b375]/15 text-[#d8b375] border border-[#d8b375]/30">DeepSeek Proof</span>
-            <span className="px-1.5 py-0.5 rounded bg-white/5 text-white/70 border border-white/10">Groq Fallback</span>
-          </div>
-        </div>
-
-        <div className="relative z-10 flex items-center justify-between pt-2 border-t border-white/10 text-[10px] text-white/50">
-          <span>LaTeX KaTeX Rendered</span>
-          <span className="text-[#d8b375]">Multi-Provider 99.8%</span>
-        </div>
-      </div>
-    )
-  }
-
   if (id === 'scholars-hub') {
     return (
       <div className={`relative w-full h-full overflow-hidden bg-[#080f0b] rounded-xl flex flex-col justify-between p-4 font-mono select-none ${className}`}>
