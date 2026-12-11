@@ -11,7 +11,7 @@ export const articles = [
     date: 'October 2026',
     readTime: '6 min read',
     tags: ['AI Engineering', 'Systems', 'LLMs', 'Resilience'],
-    excerpt: 'Frontier AI models are commodities with unpredictable latency and rate limits. By decoupling reasoning from transport and deploying adaptive fallback ladders, we achieved 99.8% uptime on JEE Doubt Solver without breaking student sessions.',
+    excerpt: 'Frontier AI models are commodities with unpredictable latency and rate limits. By decoupling reasoning from transport and deploying adaptive fallback ladders, we achieved 99.8% uptime without breaking student sessions.',
     content: `
 ### The Illusion of Model Monoliths
 
