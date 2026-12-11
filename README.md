@@ -10,7 +10,7 @@ An immersive, interactive personal portfolio and digital universe built with **R
 
 1. **Home / Cinematic Introduction**: High-contrast typography (`Instrument Serif`, `Manrope`, `Geist Mono`), live status indicator, and real-time luminance-mapped portrait particle matrix.
 2. **The 3D Project Universe**: Spatial WebGL constellation with organic drifting nodes, depth-of-field, mouse parallax, and dual-mode toggle between **3D Universe** and **Editorial List**.
-3. **Dedicated Case Studies**: 16-point architectural breakdowns for production software (FastAPI WhatsApp FSM, JEE STEM solver, Scholars Hub, MediaPipe computer vision).
+3. **Dedicated Case Studies**: 16-point architectural breakdowns for production software (FastAPI WhatsApp FSM, Scholars Hub, MediaPipe computer vision).
 4. **About Me**: Engineering journey at **KJ Somaiya School of Engineering (BTech 2026–2030)**, commercial freelance practice, photography, and product philosophy.
 5. **Experience & Verified Credentials**:
    - Academic & independent practice timeline
