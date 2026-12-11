@@ -44,11 +44,10 @@ Dev Tools:   Git / GitHub`,
   projects: `Shipped Software & Production Artifacts
 -----------------------------------------------------------
 [01] Multi-Tenant WhatsApp Bot  - Config-driven FSM engine on FastAPI
-[02] JEE Doubt Solver           - Multi-provider LLM router across 5 models
-[03] Scholars Hub               - Modern digital presence for premier coaching
-[04] Particle Storm             - MediaPipe hand-tracking kinetic particle engine
-[05] Virtual Blackboard         - In-air camera drawing canvas (OpenCV + HTML5)
-[06] Speak Smart Club           - Client portal for spoken-English academy
+[02] Scholars Hub               - Modern digital presence for premier coaching
+[03] Particle Storm             - MediaPipe hand-tracking kinetic particle engine
+[04] Virtual Blackboard         - In-air camera drawing canvas (OpenCV + HTML5)
+[05] Speak Smart Club           - Client portal for spoken-English academy
 Type "projects" or scroll up to section 02 to explore the 3D Universe.`,
 
   contact: `Direct Communication Channels
