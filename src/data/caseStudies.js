@@ -70,76 +70,12 @@ export const caseStudies = [
         live: 'https://parshva-fsm-engine.netlify.app/',
         github: 'https://github.com/parshvashah2008/whatsapp-bot'
       },
-      nextProjectId: 'jee-doubt-solver'
-    }
-  },
-  {
-    id: 'jee-doubt-solver',
-    num: '02',
-    title: 'JEE Doubt Solver',
-    subtitle: 'Intelligent Multi-Provider STEM Tutor with Vision-Language Fallbacks',
-    tag: 'Production AI',
-    category: 'AI & Machine Learning',
-    year: '2026',
-    status: 'Live In Production',
-    color: '#d8b375',
-    secondaryColor: '#c8f53c',
-    stack: ['React', 'Vite', 'Tailwind CSS', 'OpenAI API', 'Google Gemini 1.5 Pro', 'Groq LPU', 'DeepSeek', 'KaTeX'],
-    liveUrl: 'https://jee-doubts-solver.netlify.app/',
-    linkLabel: 'Open Application',
-    githubUrl: 'https://github.com/parshvashah2008/jee-doubt-solver',
-    summary: 'A resilient STEM solving engine routing queries across 5 LLM providers with automatic visual OCR inspection, LaTeX math typesetting, and zero-downtime key rotation.',
-    
-    sections: {
-      intro: 'Competitive engineering entrance exams like JEE Advanced require rigorous step-by-step mathematical reasoning, complex diagram parsing (circuit diagrams, coordinate geometry, organic chemistry reaction mechanisms), and LaTeX notation. Single-model applications regularly fail due to rate limits, hallucinated formulas, or high token latency. I engineered a multi-provider platform built specifically for Indian STEM students.',
-      heroVisual: {
-        headline: 'Dynamic Multi-LLM Routing Engine for Complex STEM Question Parsing',
-        caption: 'Routes equations, diagrams, and handwritten notes through optimal vision and reasoning models.'
-      },
-      overview: 'JEE Doubt Solver is a full-featured web application that lets students upload handwritten or printed questions, specify their desired depth of explanation (concept primer, formula breakdown, or full derivation), and receive verified step-by-step solutions rendered in clean KaTeX math notation. The backend architecture intelligently routes between OpenAI GPT-4o, Google Gemini 1.5 Pro, Groq Llama-3-70B, Kimi, and DeepSeek-V3 based on provider health, vision capability requirements, and latency targets.',
-      problem: 'Students preparing for JEE study late at night when offline tutoring is unavailable. When using standard ChatGPT or consumer chatbots, formulas are formatted as unreadable plain text, complex physics diagrams are misinterpreted, and hitting rate limits abruptly halts study sessions. Furthermore, different frontier models excel at different domains: Gemini has superior multimodal diagram vision, while DeepSeek and Llama-3-70B on Groq provide near-instantaneous mathematical derivation.',
-      whyBuilt: 'Having prepared for competitive entrance exams myself as an engineering student at KJ Somaiya, I experienced firsthand the friction of getting stuck on a single rotational mechanics problem for hours without verification. I wanted to build a dedicated tool that never goes down and formats math properly.',
-      research: 'Benchmarked 6 different LLM APIs against 50 past JEE Advanced physics and mathematics questions. Found that: 1. Gemini 1.5 Pro had the highest accuracy on hand-drawn circuit and mechanics diagrams; 2. DeepSeek and OpenAI excelled at step-by-step calculus proofs; 3. Groq provided sub-second time-to-first-token for quick conceptual queries. This evidence mandated a multi-provider fallback strategy.',
-      architecture: {
-        pattern: 'Client-Side Key Vault & Adaptive Provider Router',
-        description: '1. Input Processor: Image uploaded via drag-and-drop or camera capture, scaled and converted to base64 with dimension clamping.\n2. Capability Detector: If visual image is present, the router filters available providers down to vision-capable models (Gemini 1.5, GPT-4o).\n3. Provider Health Check: Evaluates cached latency and failure states. Attempts primary selected provider.\n4. Fallback Circuit Breaker: If primary model throws 429 (rate limit) or 503 (overload), the engine seamlessly shifts payload to fallback model without discarding student input.\n5. LaTeX Pipeline: Markdown stream parsed incrementally, identifying KaTeX delimiters ($...$ and $$...$$) and rendering math symbols without layout shifts.',
-        flow: ['Student Upload / Equation Input', 'Vision Detection & Prompt Normalization', 'Provider Selection & API Dispatch', 'Stream Decoding & KaTeX Math Parsing', 'Bookmark / Solution History Cache']
-      },
-      uiUx: 'Designed with a high-contrast dark theme optimized for long study sessions. Includes one-click equation copy, toggleable solution stages, history drawer saved in localStorage, and LaTeX render toggle.',
-      development: 'Built using React and Vite with strict component separation: EquationInput, ProviderSelector, SolutionStreamer, and KaTeXRenderer. Leveraged browser native Streams API for real-time token rendering.',
-      techStackDetails: [
-        { name: 'Google Gemini 1.5 Pro', role: 'Primary vision model for diagram, circuit, and geometry OCR' },
-        { name: 'Groq Cloud', role: 'Ultra-low latency inference for quick concept checks and formula queries' },
-        { name: 'DeepSeek & OpenAI', role: 'Rigorous derivation engine for calculus and multi-step proofs' },
-        { name: 'KaTeX', role: 'Fast math typesetting rendering complex integral and matrix equations' },
-        { name: 'Tailwind CSS', role: 'Responsive layout tested across desktop and mobile screens' }
-      ],
-      challenges: [
-        'LaTeX Delimiter Inconsistencies: Different LLMs output math in inconsistent notations (\\[...\\] vs $$...$$ vs equation blocks).',
-        'Large Image Payload Latency: High-resolution smartphone camera photos exceeded 10MB, causing payload timeouts.',
-        'Handling API Rate Limits Gracefully: Free-tier API keys hitting 429s during peak evening hours.'
-      ],
-      solutions: [
-        'Built an input normalization regex pipeline that standardizes all mathematical blocks before feeding them into the KaTeX rendering DOM node.',
-        'Implemented client-side canvas downsampling: high-res photos are compressed to 1400px JPEG at 82% quality in < 120ms before upload.',
-        'Designed an automatic fallback ladder: if Provider A returns 429, the engine automatically catches the error, notifies the UI with a subtle badge ("Switching to Gemini backup"), and delivers the answer without student interruption.'
-      ],
-      demonstration: [
-        { label: 'Diagram Recognition', detail: 'Extracts resistor values, current directions, and capacitor charges from photos.' },
-        { label: 'Step-by-Step Derivation', detail: 'Breaks complex proofs into Concept -> Formula -> Numerical Substitution -> Final Answer.' },
-        { label: 'Zero-Downtime Resilience', detail: 'Survives individual provider outages through multi-cloud failover.' }
-      ],
-      resultsLearnings: 'Deployed live on Netlify with active daily student usage across peer groups. Demonstrated the value of building resilience at the application layer rather than relying on a single AI provider.',
-      links: {
-        live: 'https://jee-doubts-solver.netlify.app/',
-        github: 'https://github.com/parshvashah2008/jee-doubt-solver'
-      },
       nextProjectId: 'scholars-hub'
     }
   },
   {
     id: 'scholars-hub',
-    num: '03',
+    num: '02',
     title: 'Scholars Hub',
     subtitle: 'Modern Digital Presence & Admissions Funnel for Premier Education Academy',
     tag: 'Client Work',
@@ -202,7 +138,7 @@ export const caseStudies = [
   },
   {
     id: 'particle-storm',
-    num: '04',
+    num: '03',
     title: 'Particle Storm',
     subtitle: 'Camera-Based Hand Tracking Particle Simulation via Computer Vision',
     tag: 'Live Experiment',
@@ -265,7 +201,7 @@ export const caseStudies = [
   },
   {
     id: 'virtual-blackboard',
-    num: '05',
+    num: '04',
     title: 'Virtual Blackboard',
     subtitle: 'Touchless Air-Drawing & Gesture Annotation Canvas for Remote Education',
     tag: 'CV Application',
@@ -328,7 +264,7 @@ export const caseStudies = [
   },
   {
     id: 'speak-smart-club',
-    num: '06',
+    num: '05',
     title: 'Speak Smart Club',
     subtitle: 'Dynamic Academy Portal & Lead Generation Hub for English Communication',
     tag: 'Client Work',
@@ -391,7 +327,7 @@ export const caseStudies = [
   },
   {
     id: 'agentic-mcp-explorer',
-    num: '07',
+    num: '06',
     title: 'Model Context Protocol (MCP) & AI Agent Lab',
     subtitle: 'Explorations in Model Context Protocol, Autonomous Tool Routing & Agentic Workflows',
     tag: 'Research & Labs',
@@ -454,7 +390,7 @@ export const caseStudies = [
   },
   {
     id: 'cybernetic-audiovisual-lab',
-    num: '08',
+    num: '07',
     title: 'Cybernetic Audio-Visual Reactive Field',
     subtitle: 'Real-Time WebGL Shader & Audio Synthesis Experiment',
     tag: 'Creative WebGL',
