@@ -8,6 +8,7 @@ const CACHE_DURATION_MS = 60 * 1000 // 1 minute so new repos & GitHub Pages depl
 
 const EXCLUDED_REPOS = new Set([
   'parshva-portfolio',
+  'jee-doubt-solver',
   'parshvashah',
   'parshvashah2008',
   '.github',
@@ -17,7 +18,6 @@ const REPO_ALIAS_TO_CASE_STUDY_ID = {
   'scholars-hub---website': 'scholars-hub',
   'scholars-hub': 'scholars-hub',
   'whatsapp-bot': 'whatsapp-bot',
-  'jee-doubt-solver': 'jee-doubt-solver',
   'particle-storm': 'particle-storm',
   'virtual-blackboard': 'virtual-blackboard',
   'speak-smart-club': 'speak-smart-club',
